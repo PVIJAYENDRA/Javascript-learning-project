@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: azure;
+  padding: 20px;
+}
+.homepage-container {
+  max-width: 800px;
+  margin: auto;
+  background-color: rgb(83, 85, 25);
+  padding: 20px;
+  border-radius: 5px;
+}
+.centerText {
+  text-align: center;
+}
+.whiteText {
+  color: white;
+}
+.font20px {
+  font-size: 20px;
+}
+.font30px {
+  font-size: 30px;
+}
+.font120px {
+  font-size: 120px;
+}
+.opacityHalf {
+  opacity: 0.2;
+}
+
+.primaryButton {
+  background: none;
+  background-color: rgb(25, 14, 150);
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  margin: 10px 5px;
+  border-radius: 5px;
+  color: white;
+  display: inline-block;
+  text-decoration: none;
+}
+.primaryButton:hover {
+  background-color: rgb(3, 79, 82);
+}
+
+li {
+  list-style-position: inside;
+}
+.margi10px {
+  margin: 10px;
+}
